@@ -26,7 +26,7 @@ python-magic>=0.4.27
 
 # GitHub Integration
 PyGithub==2.6.1
-requests==2.32.4
+requests==2.33.0
 
 # Rich terminal output and interaction
 rich==14.0.0
